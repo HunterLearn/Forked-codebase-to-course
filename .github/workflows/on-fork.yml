@@ -1,0 +1,16 @@
+name: On Fork
+
+on:
+  fork:
+
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Welcome new fork
+        run: |
+          echo "🎉 Repository has been forked!"
+          echo "Fork event triggered at: $(date)"
+          echo "Repository: ${{ github.repository }}"
+          echo "Actor: ${{ github.actor }}"
